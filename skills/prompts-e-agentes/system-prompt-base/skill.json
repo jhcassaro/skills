@@ -1,0 +1,12 @@
+{
+  "name": "system-prompt-base",
+  "version": "1.0.0",
+  "description": "Estrutura reutilizável para system prompts claros e eficazes",
+  "category": "prompts-e-agentes",
+  "tags": ["system-prompt", "llm", "agente", "prompt-engineering"],
+  "author": "jhcassaro",
+  "created": "2026-03-10",
+  "updated": "2026-03-10",
+  "llm_compatible": true,
+  "raw_url": "https://raw.githubusercontent.com/jhcassaro/skills/main/skills/prompts-e-agentes/system-prompt-base/SKILL.md"
+}

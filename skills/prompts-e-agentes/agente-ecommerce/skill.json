@@ -1,0 +1,12 @@
+{
+  "name": "agente-ecommerce",
+  "version": "1.0.0",
+  "description": "System prompt completo para agente de atendimento ao cliente de e-commerce com CDC brasileiro",
+  "category": "prompts-e-agentes",
+  "tags": ["ecommerce", "atendimento", "cdc", "agente", "whatsapp", "chat"],
+  "author": "jhcassaro",
+  "created": "2026-03-10",
+  "updated": "2026-03-10",
+  "llm_compatible": true,
+  "raw_url": "https://raw.githubusercontent.com/jhcassaro/skills/main/skills/prompts-e-agentes/agente-ecommerce/SKILL.md"
+}

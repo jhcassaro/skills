@@ -1,0 +1,12 @@
+{
+  "name": "nome-da-skill",
+  "version": "1.0.0",
+  "description": "Descrição curta da skill",
+  "category": "categoria/subcategoria",
+  "tags": ["tag1", "tag2"],
+  "author": "jhcassaro",
+  "created": "YYYY-MM-DD",
+  "updated": "YYYY-MM-DD",
+  "llm_compatible": true,
+  "raw_url": "https://raw.githubusercontent.com/jhcassaro/skills/main/skills/categoria/nome-da-skill/SKILL.md"
+}
